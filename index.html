@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Samarth Makol — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav__logo">SM.</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact" class="nav__cta">Contact</a></li>
+    </ul>
+    <!-- hamburger for mobile -->
+    <button class="nav__burger" id="burger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- mobile dropdown -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about"     onclick="closeMobile()">About</a>
+    <a href="#education" onclick="closeMobile()">Education</a>
+    <a href="#skills"    onclick="closeMobile()">Skills</a>
+    <a href="#contact"   onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <div class="hero__photo-wrap">
+        <img src="IMG_2904.jpeg" alt="Samarth Makol" class="hero__photo" />
+      </div>
+      <div class="hero__text">
+        <p class="hero__tag">BBA Student &nbsp;·&nbsp; Finance &amp; Entrepreneurship</p>
+        <h1 class="hero__name">Samarth<br/><span>Makol.</span></h1>
+        <div class="hero__meta">
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Degree</span>
+            <span class="hero__meta-value">BBA — Digital Business &amp; Entrepreneurship</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Institute</span>
+            <span class="hero__meta-value">Indian Institute of Management, Bangalore</span>
+          </div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-label">Status</span>
+            <span class="hero__meta-value">Open to Internships &amp; Opportunities</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll">scroll ↓</div>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section section--light" id="about">
+    <div class="container">
+      <div class="section__label">01 — About</div>
+      <h2 class="section__heading">About Me</h2>
+      <div class="about__grid">
+        <div class="about__bio">
+          <p>I'm a first-year BBA student at IIM Bangalore, with a keen interest in finance, entrepreneurship, and content creation. I enjoy analysing financial markets and reading books voraciously across all genres.</p>
+          <p>Outside academics, I love sports, exploration, and travelling. I also run my own venture — <strong>Zetrahedron</strong> — where I create content and host podcasts.</p>
+          <p>I'm actively looking for internship opportunities where I can apply classroom learning to real-world challenges.</p>
+        </div>
+        <div class="about__cards">
+          <div class="info-card">
+            <span class="info-card__label">Based In</span>
+            <span class="info-card__value">Panchkula, India</span>
+          </div>
+          <div class="info-card">
+            <span class="info-card__label">Date of Birth</span>
+            <span class="info-card__value">January 7, 2007</span>
+          </div>
+          <div class="info-card">
+            <span class="info-card__label">Open To</span>
+            <span class="info-card__value">Internships &amp; Opportunities</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interests -->
+      <div class="interests">
+        <h3 class="interests__heading">Interests &amp; Hobbies</h3>
+        <div class="interests__list">
+          <div class="interest-chip">📈 Financial Markets</div>
+          <div class="interest-chip">📚 Reading Books</div>
+          <div class="interest-chip">🎙️ Podcasting</div>
+          <div class="interest-chip">🏃 Sports</div>
+          <div class="interest-chip">✈️ Travelling</div>
+          <div class="interest-chip">🌍 Exploration</div>
+          <div class="interest-chip">💡 Entrepreneurship</div>
+          <div class="interest-chip">🎨 Content Creation</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section class="section section--dark" id="education">
+    <div class="container">
+      <div class="section__label">02 — Education</div>
+      <h2 class="section__heading">Education</h2>
+      <div class="timeline">
+
+        <div class="timeline__item">
+          <div class="timeline__year">2025 — 2028</div>
+          <div class="timeline__card">
+            <h3 class="timeline__degree">BBA — Digital Business &amp; Entrepreneurship</h3>
+            <p class="timeline__school">Indian Institute of Management, Bangalore</p>
+            <p class="timeline__desc">Exploring finance, entrepreneurship, digital strategy, and business research. Building a foundation for a career in finance and venture building.</p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__year">2025</div>
+          <div class="timeline__card">
+            <h3 class="timeline__degree">Class XII — Non-Medical (CBSE)</h3>
+            <p class="timeline__school">Hansraj Public School · Panchkula, Haryana</p>
+            <p class="timeline__desc">Studied Physics, Chemistry, Mathematics along with business electives. Developed strong analytical and problem-solving skills.</p>
+            <span class="timeline__badge">CBSE 2025</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section--mid" id="skills">
+    <div class="container">
+      <div class="section__label">03 — Skills</div>
+      <h2 class="section__heading">Skills</h2>
+      <div class="skills__grid">
+
+        <div class="skill-group">
+          <h4 class="skill-group__title">Finance &amp; Markets</h4>
+          <div class="skill-group__tags">
+            <span class="tag">Financial Market Analytics</span>
+            <span class="tag">Basic Accounting</span>
+            <span class="tag">Analytical Thinking</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group__title">Business &amp; Ventures</h4>
+          <div class="skill-group__tags">
+            <span class="tag">Entrepreneurship</span>
+            <span class="tag">Business Research</span>
+            <span class="tag">Content Creation</span>
+            <span class="tag">Podcasting</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group__title">Tools &amp; Applications</h4>
+          <div class="skill-group__tags">
+            <span class="tag">Adobe Premiere Pro</span>
+            <span class="tag">Microsoft Excel</span>
+            <span class="tag">MS Word</span>
+            <span class="tag">Adobe Creative Cloud</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Venture callout -->
+      <div class="venture-card">
+        <div class="venture-card__icon">🚀</div>
+        <div>
+          <h4 class="venture-card__name">Zetrahedron</h4>
+          <p class="venture-card__desc">My own content creation venture — producing podcasts and digital content that explore ideas at the intersection of business, finance, and culture.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section--dark" id="contact">
+    <div class="container">
+      <div class="section__label">04 — Contact</div>
+      <h2 class="section__heading">Get in Touch</h2>
+      <p class="contact__sub">Open to internships and opportunities — feel free to reach out!</p>
+
+      <div class="contact__grid">
+        <a href="mailto:makolsamarth@gmail.com" class="contact-card">
+          <span class="contact-card__icon">✉️</span>
+          <span class="contact-card__label">Email</span>
+          <span class="contact-card__value">makolsamarth@gmail.com</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/samarth-makol-a2799139a" target="_blank" class="contact-card">
+          <span class="contact-card__icon">💼</span>
+          <span class="contact-card__label">LinkedIn</span>
+          <span class="contact-card__value">linkedin.com/in/samarth-makol</span>
+        </a>
+
+        <a href="https://www.instagram.com/samarthmakol" target="_blank" class="contact-card">
+          <span class="contact-card__icon">📸</span>
+          <span class="contact-card__label">Instagram</span>
+          <span class="contact-card__value">@samarthmakol</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <p>© 2026 Samarth Makol &nbsp;·&nbsp; IIM Bangalore</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
