@@ -1,224 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Samarth Makol — Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samarth Makol, founder of Zetrahedron</title>
+  <meta name="description" content="Samarth Makol is the founder of Zetrahedron, an interview channel for young people, and studies computer science at UNSW Bengaluru and business at IIM Bangalore.">
+  <meta name="theme-color" content="#052a31">
+
+  <!-- What people see when this link is shared on WhatsApp or LinkedIn -->
+  <meta property="og:title" content="Samarth Makol">
+  <meta property="og:description" content="Founder of Zetrahedron. Computer science at UNSW Bengaluru, business at IIM Bangalore.">
+  <meta property="og:image" content="https://samarthmakol.github.io/preview.jpg">
+  <meta property="og:url" content="https://samarthmakol.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Font: Schibsted Grotesk, from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+
+  <!-- All the styling lives in this external file -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav id="navbar">
-    <div class="nav__logo">SM.</div>
-    <ul class="nav__links">
+  <a class="skip-link" href="#main">Skip to the content</a>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="site-nav" class="dark" aria-label="Main">
+    <a class="brand" href="#top" aria-label="Samarth Makol, back to the top">
+      <img src="favicon.svg" alt="" width="30" height="30">
+      <span>Samarth Makol</span>
+    </a>
+    <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
+      <li><a href="#honours">Honours</a></li>
+      <li><a href="#leadership">Leadership</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact" class="nav__cta">Contact</a></li>
+      <li class="small-screens"><a href="#contact">Work with me</a></li>
     </ul>
-    <!-- hamburger for mobile -->
-    <button class="nav__burger" id="burger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
+    <a class="button" href="#contact">Work with me</a>
   </nav>
 
-  <!-- mobile dropdown -->
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#about"     onclick="closeMobile()">About</a>
-    <a href="#education" onclick="closeMobile()">Education</a>
-    <a href="#skills"    onclick="closeMobile()">Skills</a>
-    <a href="#contact"   onclick="closeMobile()">Contact</a>
-  </div>
+  <!-- ========== OPENING SCREEN ========== -->
+  <header id="top" class="dark">
+    <div class="intro">
+      <h1>Samarth Makol</h1>
+      <p class="tagline">Founder of Zetrahedron, an interview channel about careers, money and decisions for young people.</p>
+      <p class="degrees-line">I also study computer science at UNSW Bengaluru and business at IIM Bangalore.</p>
+      <p class="actions">
+        <a class="button" href="#contact">Work with me</a>
+        <a class="text-link" href="#episodes">See the interviews</a>
+      </p>
+    </div>
 
-  <!-- ===== HERO ===== -->
-  <header class="hero" id="hero">
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <div class="hero__photo-wrap">
-        <img src="IMG_2904.jpeg" alt="Samarth Makol" class="hero__photo" />
-      </div>
-      <div class="hero__text">
-        <p class="hero__tag">BBA Student &nbsp;·&nbsp; Finance &amp; Entrepreneurship</p>
-        <h1 class="hero__name">Samarth<br/><span>Makol.</span></h1>
-        <div class="hero__meta">
-          <div class="hero__meta-item">
-            <span class="hero__meta-label">Degree</span>
-            <span class="hero__meta-value">BBA — Digital Business &amp; Entrepreneurship</span>
-          </div>
-          <div class="hero__meta-item">
-            <span class="hero__meta-label">Institute</span>
-            <span class="hero__meta-value">Indian Institute of Management, Bangalore</span>
-          </div>
-          <div class="hero__meta-item">
-            <span class="hero__meta-label">Status</span>
-            <span class="hero__meta-value">Open to Internships &amp; Opportunities</span>
-          </div>
-        </div>
-        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+    <!-- The net of a tetrahedron: one base (the photo) and three faces that fold -->
+    <div class="net-view">
+      <div class="net">
+        <span class="shadow"></span>
+        <img class="face face-base" src="samarth-makol.webp" width="900" height="779"
+             alt="Samarth Makol, wearing a white shirt and a black waistcoat">
+        <a class="face face-top gold-light" href="#experience">
+          <strong>Venture</strong>
+          <span>Zetrahedron, since 2026</span>
+        </a>
+        <a class="face face-left gold" href="#education">
+          <strong>Education</strong>
+          <span>UNSW and IIM Bangalore</span>
+        </a>
+        <a class="face face-right gold-deep" href="#leadership">
+          <strong>Leadership</strong>
+          <span>Debate, Model UN, Rotaract</span>
+        </a>
       </div>
     </div>
-    <div class="hero__scroll">scroll ↓</div>
   </header>
 
-  <!-- ===== ABOUT ===== -->
-  <section class="section section--light" id="about">
-    <div class="container">
-      <div class="section__label">01 — About</div>
-      <h2 class="section__heading">About Me</h2>
-      <div class="about__grid">
-        <div class="about__bio">
-          <p>I'm a first-year BBA student at IIM Bangalore, with a keen interest in finance, entrepreneurship, and content creation. I enjoy analysing financial markets and reading books voraciously across all genres.</p>
-          <p>Outside academics, I love sports, exploration, and travelling. I also run my own venture — <strong>Zetrahedron</strong> — where I create content and host podcasts.</p>
-          <p>I'm actively looking for internship opportunities where I can apply classroom learning to real-world challenges.</p>
+  <main id="main">
+
+    <!-- ========== KEY FIGURES ========== -->
+    <ul class="figures gold">
+      <li><strong>11</strong> full-length episodes since March</li>
+      <li><strong>6h 51m</strong> of conversation published</li>
+      <li><strong>10</strong> guests interviewed</li>
+      <li><strong>2</strong> degrees under way at once</li>
+    </ul>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div>
+        <p class="lead">I am a student founder working across media, business and AI. I run an interview channel, study computer science on campus and business online, and I am looking for an internship where I can use all of it.</p>
+        <dl class="facts">
+          <div><dt>Based in</dt><dd>Panchkula and Bengaluru</dd></div>
+          <div><dt>Languages</dt><dd>English, Hindi and Punjabi</dd></div>
+          <div><dt>Outside work</dt><dd>Financial markets, reading, sport, travel and singing</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section">
+      <h2>Entrepreneurial experience</h2>
+      <div>
+        <h3>Zetrahedron</h3>
+        <p class="role">Founder and host, March 2026 to present</p>
+        <p>An educational YouTube podcast and interview platform on finance, careers and decision-making, made for young people. Guests so far include a former IAS officer and TEDx speaker, college directors, heads of incubation centres, a corporate lawyer and CEOs. The channel earns revenue through a selective guest-appearance model.</p>
+
+        <h4>What I run for every episode</h4>
+        <ol class="pipeline">
+          <li><b>Find</b> Guest research and outreach</li>
+          <li><b>Prepare</b> Questions and background</li>
+          <li><b>Host</b> The interview itself</li>
+          <li><b>Produce</b> With a small editing team</li>
+        </ol>
+
+        <p class="actions">
+          <a class="button" href="https://www.youtube.com/@zetrahedron" target="_blank" rel="noopener">Watch on YouTube</a>
+          <a class="text-link" href="https://samarthmakol.github.io/zetrahedron-website/" target="_blank" rel="noopener">Visit the podcast website</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="episodes" class="section dark">
+      <h2>Episodes so far</h2>
+      <!-- style="" holds only the length of each episode in minutes.
+           The CSS turns that number into the bar under the row. -->
+      <ol class="episodes">
+        <li style="--min: 38"><a href="https://www.youtube.com/watch?v=uyHe1W_GdQE" target="_blank" rel="noopener"><b>Dr. Ruchi Singla</b> <span>Funding, IP and incubators for new founders</span> <time datetime="PT38M">38 min</time></a></li>
+        <li style="--min: 26"><a href="https://www.youtube.com/watch?v=Krer-cIvDhg" target="_blank" rel="noopener"><b>Dr. Ramandeep Saini</b> <span>Is your degree already obsolete?</span> <time datetime="PT26M">26 min</time></a></li>
+        <li style="--min: 31"><a href="https://www.youtube.com/watch?v=XH2PRBAiMHo" target="_blank" rel="noopener"><b>Deepali Gulati</b> <span>Does a young company need HR?</span> <time datetime="PT31M">31 min</time></a></li>
+        <li style="--min: 41"><a href="https://www.youtube.com/watch?v=9UOGQHirtcI" target="_blank" rel="noopener"><b>Hitesh Gulati</b> <span>Starting a company while in college</span> <time datetime="PT41M">41 min</time></a></li>
+        <li style="--min: 40"><a href="https://www.youtube.com/watch?v=kEk4lZ9uI6E" target="_blank" rel="noopener"><b>Advocate Ekant</b> <span>Company law every founder should know</span> <time datetime="PT40M">40 min</time></a></li>
+        <li style="--min: 22"><a href="https://www.youtube.com/watch?v=nBEdYouKGRM" target="_blank" rel="noopener"><b>Vivek Atray</b> <span>Life after the civil services exam</span> <time datetime="PT22M">22 min</time></a></li>
+        <li style="--min: 49"><a href="https://www.youtube.com/watch?v=Qb3-fZ9jj9s" target="_blank" rel="noopener"><b>Arvind Chauhan</b> <span>The IIT tag: talent or label?</span> <time datetime="PT49M">49 min</time></a></li>
+        <li style="--min: 53"><a href="https://www.youtube.com/watch?v=fz3VTsHrRk8" target="_blank" rel="noopener"><b>Arvind Chauhan</b> <span>Four top-ten JEE ranks from one class</span> <time datetime="PT53M">53 min</time></a></li>
+        <li style="--min: 32"><a href="https://www.youtube.com/watch?v=r46Jm5AOzwM" target="_blank" rel="noopener"><b>Dr. Ashok Kataria</b> <span>What preparing for JEE is really like</span> <time datetime="PT32M">32 min</time></a></li>
+        <li style="--min: 38"><a href="https://www.youtube.com/watch?v=uX2w2ud_EWU" target="_blank" rel="noopener"><b>Harpreet Kaur</b> <span>A strategy for NEET, and for overthinking</span> <time datetime="PT38M">38 min</time></a></li>
+        <li style="--min: 42"><a href="https://www.youtube.com/watch?v=uicUzZAbIKs" target="_blank" rel="noopener"><b>Dr. Rajan Gupta</b> <span>What works for skin, acne and ageing</span> <time datetime="PT42M">42 min</time></a></li>
+      </ol>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div>
+        <div class="columns">
+          <article>
+            <h3>UNSW Bengaluru</h3>
+            <p class="role">Bachelor of Science in Computer Science</p>
+            <p>2026 to present. Part of the founding cohort of the University of New South Wales in Bengaluru.</p>
+            <h4>Courses so far</h4>
+            <ul class="courses">
+              <li>Programming Fundamentals</li>
+              <li>Mathematics 1A</li>
+              <li>Discrete Mathematics</li>
+              <li>Data Analysis</li>
+            </ul>
+          </article>
+          <article>
+            <h3>IIM Bangalore</h3>
+            <p class="role">BBA in Digital Business and Entrepreneurship</p>
+            <p>2025 to present. Online, with on-campus immersions. Batch 2, currently in Term 4.</p>
+            <h4>Courses include</h4>
+            <ul class="courses">
+              <li>Business Statistics for Entrepreneurs I to III</li>
+              <li>Principles of Microeconomics</li>
+              <li>Management Accounting</li>
+              <li>Financial Statements and Business Performance</li>
+              <li>Marketing Fundamentals</li>
+              <li>Entrepreneurial Mindset and Methods</li>
+            </ul>
+          </article>
         </div>
-        <div class="about__cards">
-          <div class="info-card">
-            <span class="info-card__label">Based In</span>
-            <span class="info-card__value">Panchkula, India</span>
+
+        <div class="winter">
+          <h3>Two winter schools in December 2026</h3>
+          <!-- A calendar strip: 31 columns, one for each day of the month -->
+          <div class="december" aria-hidden="true">
+            <span class="day day-1">1</span>
+            <span class="day day-7">7</span>
+            <span class="day day-14">14</span>
+            <span class="day day-18">18</span>
+            <span class="day day-30">30</span>
+            <span class="bar bar-mandi dark">IIT Mandi</span>
+            <span class="bar bar-iisc gold">IISc</span>
           </div>
-          <div class="info-card">
-            <span class="info-card__label">Date of Birth</span>
-            <span class="info-card__value">January 7, 2007</span>
+          <div class="columns">
+            <article>
+              <h4>IIT Mandi Basecamp, 7 to 30 December</h4>
+              <p>Generative AI Winter Residential Programme, on campus. Track A, GenAI Engineering: Python, machine learning, LLMs, RAG and AI agents.</p>
+            </article>
+            <article>
+              <h4>Indian Institute of Science, 14 to 18 December</h4>
+              <p>Second Online Winter School on Matter, Life &amp; Cosmos, run by the Department of Physics.</p>
+            </article>
           </div>
-          <div class="info-card">
-            <span class="info-card__label">Open To</span>
-            <span class="info-card__value">Internships &amp; Opportunities</span>
-          </div>
+        </div>
+
+        <div class="school">
+          <h3>Hansraj Public School</h3>
+          <p class="role">Sector 6, Panchkula. CBSE, English medium, 2011 to 2025</p>
+          <ul class="results">
+            <li><strong>95.4%</strong> Class X, best five subjects (2023)</li>
+            <li><strong>91.5%</strong> Class XII Science, best four subjects (2025)</li>
+            <li><strong>89.0%</strong> Class XII Science, across all five subjects</li>
+          </ul>
         </div>
       </div>
+    </section>
 
-      <!-- Interests -->
-      <div class="interests">
-        <h3 class="interests__heading">Interests &amp; Hobbies</h3>
-        <div class="interests__list">
-          <div class="interest-chip">📈 Financial Markets</div>
-          <div class="interest-chip">📚 Reading Books</div>
-          <div class="interest-chip">🎙️ Podcasting</div>
-          <div class="interest-chip">🏃 Sports</div>
-          <div class="interest-chip">✈️ Travelling</div>
-          <div class="interest-chip">🌍 Exploration</div>
-          <div class="interest-chip">💡 Entrepreneurship</div>
-          <div class="interest-chip">🎨 Content Creation</div>
+    <!-- ========== HONOURS ========== -->
+    <section id="honours" class="section">
+      <h2>Honours and awards</h2>
+      <div class="honours">
+        <article class="top-honour dark">
+          <h3>Highest Commendation, UN Security Council</h3>
+          <p>Representing the USA in the Model UN at NOVA Unplugged 2026, the flagship campus event of the BBA (DBE) programme at IIM Bangalore.</p>
+        </article>
+        <article>
+          <h3>Gold Medal of Excellence</h3>
+          <p>SOF National Science Olympiad 2022–23 (Class X). Ranks: school 3, city 30, zonal 297, regional 439, international 516.</p>
+        </article>
+        <article>
+          <h3>75% fee waiver, Class XI</h3>
+          <p>School merit scholarship and Scholar status, awarded on the Class X result.</p>
+        </article>
+        <article>
+          <h3>50% fee waiver, Class XII</h3>
+          <p>School merit scholarship and Scholar status, awarded for a top-three rank in Class XI.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== LEADERSHIP AND SERVICE ========== -->
+    <section id="leadership" class="section">
+      <h2>Leadership and service</h2>
+      <div class="entries">
+        <article>
+          <h3>Rotaract Club of Chandigarh Midtown</h3>
+          <p class="role">Volunteer and member, Rotary District 3080, 2023 to 2026</p>
+          <ul class="points">
+            <li>Helped organise public drives and events for economically weaker sections, children with special needs and the LGBTQ community.</li>
+            <li>Co-developed short-term operational workshops for these groups with local schools.</li>
+            <li>Spoke regularly at club and community events.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Parliamentary debate</h3>
+          <p class="role">Hansraj Parliamentary Debate Championship</p>
+          <p>Competed in the British and Asian parliamentary format.</p>
+        </article>
+        <article>
+          <h3>Youth Parliament</h3>
+          <p class="role">Kishore Sabha sitting, 27 May 2022</p>
+          <p>Held under the National Youth Parliament Scheme of the Ministry of Parliamentary Affairs, Government of India.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">Area</th><th scope="col">Skill</th><th scope="col">Background</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="4">AI</th><td>Python</td><td rowspan="4">GenAI Engineering track, IIT Mandi Basecamp</td></tr>
+          <tr><td>Machine learning</td></tr>
+          <tr><td>Large language models (LLMs)</td></tr>
+          <tr><td>Retrieval-augmented generation (RAG)</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="2">Media</th><td>Adobe Premiere Pro</td><td>Podcast and video production</td></tr>
+          <tr><td>Digital marketing</td><td>Social media for Zetrahedron</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup" rowspan="3">Technical</th><td>Microsoft Excel</td><td>Data analysis</td></tr>
+          <tr><td>C programming</td><td>Introductory level, through university coursework</td></tr>
+          <tr><td>Maple</td><td>Basic level, for mathematics</td></tr>
+        </tbody>
+        <tbody>
+          <tr><th scope="rowgroup">Music</th><td>Hindustani classical</td><td>Trained vocalist</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- ========== CONTACT ========== -->
+  <footer id="contact" class="dark">
+    <h2>Work with me</h2>
+    <!-- Three cards, in the colours of the three faces of the solid -->
+    <div class="offers">
+      <article class="card gold-light">
+        <h3>Offer an internship</h3>
+        <p>In business, media or AI, alongside my degrees.</p>
+        <a class="text-link" href="mailto:makolsamarth@gmail.com?subject=Internship">Email about an internship</a>
+      </article>
+      <article class="card gold">
+        <h3>Be a guest</h3>
+        <p>Share your work and story in a full-length Zetrahedron episode.</p>
+        <a class="text-link" href="mailto:makolsamarth@gmail.com?subject=Guest%20on%20Zetrahedron">Email about being a guest</a>
+      </article>
+      <article class="card gold-deep">
+        <h3>Sponsor an episode</h3>
+        <p>Put your brand in front of a young, curious audience.</p>
+        <a class="text-link" href="mailto:makolsamarth@gmail.com?subject=Zetrahedron%20sponsorship">Email about sponsorship</a>
+      </article>
+    </div>
+    <div class="closing-row">
+      <div class="details">
+        <p><a class="email" href="mailto:makolsamarth@gmail.com">makolsamarth@gmail.com</a></p>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/samarth-makol-a2799139a" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/samarthmakol" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.youtube.com/@zetrahedron" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="https://www.instagram.com/samarthmakol" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+        <p class="small">© 2026 Samarth Makol. This page uses only HTML and CSS. Print it for a plain paper resume.</p>
+      </div>
+
+      <!-- The same net, folding shut as the page ends -->
+      <div class="net-view closing" aria-hidden="true">
+        <div class="net">
+          <span class="shadow"></span>
+          <span class="face face-base gold"></span>
+          <span class="face face-top gold-light"></span>
+          <span class="face face-left gold-deep"></span>
+          <span class="face face-right gold"></span>
         </div>
       </div>
     </div>
-  </section>
-
-  <!-- ===== EDUCATION ===== -->
-  <section class="section section--dark" id="education">
-    <div class="container">
-      <div class="section__label">02 — Education</div>
-      <h2 class="section__heading">Education</h2>
-      <div class="timeline">
-
-        <div class="timeline__item">
-          <div class="timeline__year">2025 — 2028</div>
-          <div class="timeline__card">
-            <h3 class="timeline__degree">BBA — Digital Business &amp; Entrepreneurship</h3>
-            <p class="timeline__school">Indian Institute of Management, Bangalore</p>
-            <p class="timeline__desc">Exploring finance, entrepreneurship, digital strategy, and business research. Building a foundation for a career in finance and venture building.</p>
-          </div>
-        </div>
-
-        <div class="timeline__item">
-          <div class="timeline__year">2025</div>
-          <div class="timeline__card">
-            <h3 class="timeline__degree">Class XII — Non-Medical (CBSE)</h3>
-            <p class="timeline__school">Hansraj Public School · Panchkula, Haryana</p>
-            <p class="timeline__desc">Studied Physics, Chemistry, Mathematics along with business electives. Developed strong analytical and problem-solving skills.</p>
-            <span class="timeline__badge">CBSE 2025</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== SKILLS ===== -->
-  <section class="section section--mid" id="skills">
-    <div class="container">
-      <div class="section__label">03 — Skills</div>
-      <h2 class="section__heading">Skills</h2>
-      <div class="skills__grid">
-
-        <div class="skill-group">
-          <h4 class="skill-group__title">Finance &amp; Markets</h4>
-          <div class="skill-group__tags">
-            <span class="tag">Financial Market Analytics</span>
-            <span class="tag">Basic Accounting</span>
-            <span class="tag">Analytical Thinking</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <h4 class="skill-group__title">Business &amp; Ventures</h4>
-          <div class="skill-group__tags">
-            <span class="tag">Entrepreneurship</span>
-            <span class="tag">Business Research</span>
-            <span class="tag">Content Creation</span>
-            <span class="tag">Podcasting</span>
-          </div>
-        </div>
-
-        <div class="skill-group">
-          <h4 class="skill-group__title">Tools &amp; Applications</h4>
-          <div class="skill-group__tags">
-            <span class="tag">Adobe Premiere Pro</span>
-            <span class="tag">Microsoft Excel</span>
-            <span class="tag">MS Word</span>
-            <span class="tag">Adobe Creative Cloud</span>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Venture callout -->
-      <div class="venture-card">
-        <div class="venture-card__icon">🚀</div>
-        <div>
-          <h4 class="venture-card__name">Zetrahedron</h4>
-          <p class="venture-card__desc">My own content creation venture — producing podcasts and digital content that explore ideas at the intersection of business, finance, and culture.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section class="section section--dark" id="contact">
-    <div class="container">
-      <div class="section__label">04 — Contact</div>
-      <h2 class="section__heading">Get in Touch</h2>
-      <p class="contact__sub">Open to internships and opportunities — feel free to reach out!</p>
-
-      <div class="contact__grid">
-        <a href="mailto:makolsamarth@gmail.com" class="contact-card">
-          <span class="contact-card__icon">✉️</span>
-          <span class="contact-card__label">Email</span>
-          <span class="contact-card__value">makolsamarth@gmail.com</span>
-        </a>
-
-        <a href="https://www.linkedin.com/in/samarth-makol-a2799139a" target="_blank" class="contact-card">
-          <span class="contact-card__icon">💼</span>
-          <span class="contact-card__label">LinkedIn</span>
-          <span class="contact-card__value">linkedin.com/in/samarth-makol</span>
-        </a>
-
-        <a href="https://www.instagram.com/samarthmakol" target="_blank" class="contact-card">
-          <span class="contact-card__icon">📸</span>
-          <span class="contact-card__label">Instagram</span>
-          <span class="contact-card__value">@samarthmakol</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <p>© 2026 Samarth Makol &nbsp;·&nbsp; IIM Bangalore</p>
   </footer>
 
-  <script src="script.js"></script>
 </body>
 </html>
